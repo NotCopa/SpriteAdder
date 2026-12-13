@@ -1,0 +1,21 @@
+older-client-fallback: ''
+
+converter:
+  max-size-kb: 1024
+
+messages:
+  usage: '<#00d5ff>/spriteadder <#15ff00>reload | menu [main|custom] | placeholder | converter get base64 (url)'
+  no-permission: '<#ff0000>You do not have permission.'
+  players-only: '<#ff0000>Only players can use the menu.'
+  reloaded: '<#15ff00>SpriteAdder reloaded.'
+  reload-failed: '<#ff0000>Reload failed. Check the console.'
+  converting: '<#00d5ff>Downloading image...'
+  saved: '<#15ff00>Base64 saved to'
+  convert-failed: '<#ff0000>Conversion failed:'
+  click-to-copy: '<#15ff00><underlined>[Click to copy]'
+  menu-info: '<#00d5ff>Click a button to <#15ff00>copy its placeholder'
+  menu-click: '<#00d5ff>Click to copy'
+  menu-search: '<#00d5ff>Search'
+  menu-previous: '<#15ff00>« Previous'
+  menu-next: '<#15ff00>Next »'
+  menu-close: '<#ff0000>Close'

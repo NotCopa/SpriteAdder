@@ -1,0 +1,8 @@
+sprites:
+  coin: 'items|item/gold_nugget'
+  money: 'items|item/emerald'
+  heart: 'gui|hud/heart/full'
+  star: 'items|item/nether_star'
+  ping: 'gui|icon/ping_5'
+  sword: 'items|item/diamond_sword'
+  grass: 'blocks|block/grass_block_side'

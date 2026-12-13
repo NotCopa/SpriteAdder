@@ -1,0 +1,16 @@
+name: SpriteAdder
+version: '${project.version}'
+author: NoCoPa
+main: dev.NoCoPa.SpriteAdder.SpriteAdderPlugin
+api-version: '1.21.8'
+depend: [PlaceholderAPI, packetevents]
+commands:
+  spriteadder:
+    description: SpriteAdder commands
+permissions:
+  spriteadder.reload:
+    default: op
+  spriteadder.menu:
+    default: op
+  spriteadder.converter:
+    default: op
