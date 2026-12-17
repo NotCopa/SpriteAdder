@@ -1,4 +1,3 @@
-<p align="center"><img src="docs/banner.svg" alt="SpriteAdder banner" width="100%"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/version-1.0.0-22d3ee" alt="version">
